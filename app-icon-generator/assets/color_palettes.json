@@ -1,0 +1,204 @@
+{
+  "professional_palettes": {
+    "vibrant": {
+      "name": "Vibrant",
+      "colors": ["#FF6B6B", "#4ECDC4", "#45B7D1", "#FFA07A", "#98D8C8"],
+      "description": "Energetic and eye-catching colors"
+    },
+    "pastel": {
+      "name": "Pastel",
+      "colors": ["#FFB3BA", "#BAFFC9", "#BAE1FF", "#FFFFBA", "#FFB3FF"],
+      "description": "Soft, gentle colors for approachable designs"
+    },
+    "corporate": {
+      "name": "Corporate",
+      "colors": ["#2C3E50", "#3498DB", "#E74C3C", "#ECF0F1", "#95A5A6"],
+      "description": "Professional and trustworthy"
+    },
+    "nature": {
+      "name": "Nature",
+      "colors": ["#2ECC71", "#27AE60", "#16A085", "#1ABC9C", "#F39C12"],
+      "description": "Earth tones and natural greens"
+    },
+    "sunset": {
+      "name": "Sunset",
+      "colors": ["#FF6B35", "#F7931E", "#FDC830", "#F37335", "#C62368"],
+      "description": "Warm sunset gradients"
+    },
+    "ocean": {
+      "name": "Ocean",
+      "colors": ["#006994", "#0892A5", "#1AC0C6", "#61E8E1", "#89E8E4"],
+      "description": "Deep to light blues"
+    },
+    "forest": {
+      "name": "Forest",
+      "colors": ["#2D4A3E", "#3E6259", "#4F7A70", "#6B9A8D", "#8ABAA5"],
+      "description": "Deep forest greens"
+    },
+    "berry": {
+      "name": "Berry",
+      "colors": ["#8E2157", "#BA3F7F", "#E35FA2", "#FF7FC5", "#FFA0D4"],
+      "description": "Rich berry tones"
+    },
+    "citrus": {
+      "name": "Citrus",
+      "colors": ["#F4A261", "#E76F51", "#E9C46A", "#2A9D8F", "#264653"],
+      "description": "Warm citrus with cool accents"
+    },
+    "midnight": {
+      "name": "Midnight",
+      "colors": ["#1A1A2E", "#16213E", "#0F3460", "#533483", "#E94560"],
+      "description": "Dark blues with vibrant accent"
+    },
+    "sakura": {
+      "name": "Sakura",
+      "colors": ["#FFE5EC", "#FFC7D8", "#FFA9C3", "#E98BA8", "#D66D8D"],
+      "description": "Japanese cherry blossom pinks"
+    },
+    "modern": {
+      "name": "Modern",
+      "colors": ["#000000", "#FFFFFF", "#FF6B6B", "#4ECDC4", "#FFE66D"],
+      "description": "Contemporary black, white, and vibrant accents"
+    }
+  },
+  "industry_palettes": {
+    "tech_saas": {
+      "name": "Tech/SaaS",
+      "colors": ["#007AFF", "#5856D6", "#FF2D55", "#F5F5F7", "#1C1C1E"],
+      "description": "Modern tech industry standard"
+    },
+    "health_wellness": {
+      "name": "Health & Wellness",
+      "colors": ["#34C759", "#00C7BE", "#FFB340", "#FFFFFF", "#F0F8FF"],
+      "description": "Calming and healthy"
+    },
+    "finance": {
+      "name": "Finance",
+      "colors": ["#003366", "#0066CC", "#00CC99", "#F0F0F0", "#1A1A1A"],
+      "description": "Trust and professionalism"
+    },
+    "creative": {
+      "name": "Creative/Art",
+      "colors": ["#9933FF", "#FF6B9D", "#FFCC00", "#1A1A1A", "#F5F5F5"],
+      "description": "Bold and artistic"
+    },
+    "food": {
+      "name": "Food & Restaurant",
+      "colors": ["#FF6B35", "#FDC830", "#C62368", "#2D2D2D", "#F5F5F5"],
+      "description": "Appetizing warm tones"
+    },
+    "eco": {
+      "name": "Nature/Eco",
+      "colors": ["#2ECC71", "#1ABC9C", "#F39C12", "#ECF0F1", "#34495E"],
+      "description": "Environmental and sustainable"
+    },
+    "gaming": {
+      "name": "Gaming",
+      "colors": ["#FF0050", "#00E5FF", "#B620E0", "#1A1A1A", "#FFFFFF"],
+      "description": "High energy and exciting"
+    },
+    "education": {
+      "name": "Education",
+      "colors": ["#3498DB", "#F39C12", "#E74C3C", "#2ECC71", "#ECF0F1"],
+      "description": "Bright and encouraging"
+    }
+  },
+  "gradient_palettes": {
+    "purple_blue": {
+      "name": "Purple Blue Gradient",
+      "colors": ["#667EEA", "#764BA2", "#F093FB"],
+      "description": "Popular modern gradient"
+    },
+    "warm_flame": {
+      "name": "Warm Flame",
+      "colors": ["#FF512F", "#F09819", "#FFC837"],
+      "description": "Fiery warm gradient"
+    },
+    "cool_blues": {
+      "name": "Cool Blues",
+      "colors": ["#00D2FF", "#3A7BD5", "#00D2FF"],
+      "description": "Cool refreshing blues"
+    },
+    "forest_mist": {
+      "name": "Forest Mist",
+      "colors": ["#134E5E", "#71B280", "#B5F5BD"],
+      "description": "Misty forest gradient"
+    },
+    "candy": {
+      "name": "Candy",
+      "colors": ["#FFB6B9", "#FAE3D9", "#BBDED6", "#8AC6D1"],
+      "description": "Sweet candy colors"
+    },
+    "neon_life": {
+      "name": "Neon Life",
+      "colors": ["#B3FFAB", "#12FFF7", "#B21BFF"],
+      "description": "Vibrant neon gradient"
+    }
+  },
+  "monochrome_palettes": {
+    "blue_mono": {
+      "name": "Blue Monochrome",
+      "colors": ["#CCE5FF", "#66B3FF", "#0066CC", "#003366", "#001933"],
+      "description": "Shades of blue"
+    },
+    "red_mono": {
+      "name": "Red Monochrome",
+      "colors": ["#FFD1D1", "#FF6B6B", "#E94A4A", "#C62828", "#8B0000"],
+      "description": "Shades of red"
+    },
+    "green_mono": {
+      "name": "Green Monochrome",
+      "colors": ["#CCFFCC", "#66FF66", "#00CC00", "#008800", "#004400"],
+      "description": "Shades of green"
+    },
+    "purple_mono": {
+      "name": "Purple Monochrome",
+      "colors": ["#E5CCFF", "#B399FF", "#8066CC", "#4D3399", "#1A0066"],
+      "description": "Shades of purple"
+    },
+    "gray_mono": {
+      "name": "Gray Monochrome",
+      "colors": ["#F5F5F5", "#CCCCCC", "#808080", "#4D4D4D", "#1A1A1A"],
+      "description": "Neutral grays"
+    }
+  },
+  "seasonal_palettes": {
+    "spring": {
+      "name": "Spring",
+      "colors": ["#FFE5EC", "#FFC7D8", "#98D8C8", "#B5F5BD", "#FFCC99"],
+      "description": "Fresh spring colors"
+    },
+    "summer": {
+      "name": "Summer",
+      "colors": ["#FFD93D", "#FF6B6B", "#4ECDC4", "#95E1D3", "#F38181"],
+      "description": "Bright summer vibes"
+    },
+    "autumn": {
+      "name": "Autumn",
+      "colors": ["#D4A574", "#A8763E", "#8B4513", "#CD853F", "#BC8F8F"],
+      "description": "Warm autumn tones"
+    },
+    "winter": {
+      "name": "Winter",
+      "colors": ["#E8F4F8", "#B8D8D8", "#7A9E9F", "#4F8A8B", "#2C5F63"],
+      "description": "Cool winter palette"
+    }
+  },
+  "accessibility_friendly": {
+    "high_contrast_1": {
+      "name": "High Contrast 1",
+      "colors": ["#000000", "#FFFFFF", "#0066CC", "#FF6600", "#00CC00"],
+      "description": "Maximum contrast for accessibility"
+    },
+    "high_contrast_2": {
+      "name": "High Contrast 2",
+      "colors": ["#1A1A1A", "#F5F5F5", "#0099CC", "#FF5733", "#33CC33"],
+      "description": "High contrast with softer extremes"
+    },
+    "colorblind_safe": {
+      "name": "Colorblind Safe",
+      "colors": ["#0072B2", "#D55E00", "#009E73", "#F0E442", "#CC79A7"],
+      "description": "Distinguishable for common color blindness"
+    }
+  }
+}

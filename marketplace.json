@@ -1,0 +1,14 @@
+{
+  "name": "cc-skills",
+  "displayName": "CC Skills",
+  "description": "Personal collection of custom Claude Code skills",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "app-icon-generator",
+      "path": "app-icon-generator",
+      "description": "Generate professional app icons for mobile and web applications using algorithmic art"
+    }
+  ]
+}
